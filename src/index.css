@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #1f2937;
+  /* Dark background */
+  color: white;
+}
+
+/* New class to center the entire application */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* New class to create the circular clipping effect */
+.mandala-clipper {
+  width: 500px;
+  height: 500px;
+  clip-path: circle(50% at 50% 50%);
+  /* This creates the perfect circular mask */
+}
